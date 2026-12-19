@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="DJQ Guard: crowd safety from the cameras you already have">
+  <style>
+    .t{font-family:'Atkinson Hyperlegible Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+    .h{font-size:84px;font-weight:700;fill:#fff;letter-spacing:-1.5px}
+    .s{font-size:26px;fill:#b9bdc6}
+    .k{font-size:15px;font-weight:700;fill:#16181d}
+    .kw{font-size:15px;font-weight:700;fill:#fff}
+    .m{font-size:14px;fill:#8b909a;letter-spacing:2px}
+    .in{opacity:0;transform:translateY(10px);animation:in .7s cubic-bezier(.2,.8,.2,1) forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+    .line{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 1.6s .3s cubic-bezier(.4,0,.2,1) forwards}
+    .proj{opacity:0;animation:fade .6s 1.7s forwards}
+    .dot{opacity:0;animation:fade .3s 1.8s forwards}
+    @keyframes in{to{opacity:1;transform:none}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes fade{to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.in,.line,.proj,.dot{animation:none;opacity:1;stroke-dashoffset:0;transform:none}}
+  </style>
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#23262d" stroke-width="1"/></pattern>
+    <linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#16181d"/><stop offset=".45" stop-color="#16181d" stop-opacity=".92"/><stop offset="1" stop-color="#16181d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8bdb" stop-opacity=".28"/><stop offset="1" stop-color="#4f8bdb" stop-opacity="0"/></linearGradient>
+    <clipPath id="r"><rect width="1280" height="420" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="420" fill="#16181d"/>
+    <rect width="1280" height="420" fill="url(#g)"/>
+    <!-- crowd count chart, right side -->
+    <path d="M560 318H1250" stroke="#2e323a" stroke-width="1.5"/>
+    <path d="M560 150H1250" stroke="#8b909a" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="1246" y="176" text-anchor="end" class="t m">LIMIT</text>
+    <path d="M560 300 C620 296 650 288 700 284 S780 262 820 258 S900 240 940 226 S1010 214 1040 196 S1090 176 1110 168 L1110 318 L560 318Z" fill="url(#area)" class="proj"/>
+    <path class="line" d="M560 300 C620 296 650 288 700 284 S780 262 820 258 S900 240 940 226 S1010 214 1040 196 S1090 176 1110 168" fill="none" stroke="#4f8bdb" stroke-width="4" stroke-linecap="round"/>
+    <path class="proj" d="M1110 168 C1150 152 1190 140 1240 128" fill="none" stroke="#4f8bdb" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
+    <circle class="dot" cx="1110" cy="168" r="8" fill="#fff"/>
+    <rect width="760" height="420" fill="url(#fadeR)"/>
+    <!-- logo -->
+    <g transform="translate(72 70)"><g class="in d1">
+      <path d="M3 3H53V53H3Z" fill="none" stroke="#fff" stroke-width="5"/>
+      <path d="M14 40L25 24L33 32L42 18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="76" y="38" class="t m" style="fill:#b9bdc6">CROWD SAFETY · CCTV · AI</text>
+    </g></g>
+    <text x="68" y="218" class="t h in d2">DJQ Guard</text>
+    <text x="72" y="264" class="t s in d3">A security system you can talk to,</text>
+    <text x="72" y="298" class="t s in d3">that understands crowds.</text>
+    <!-- state chips, as in the app: every colour also has a shape and a word -->
+    <g transform="translate(72 336)"><g class="in d4">
+      <rect width="132" height="34" rx="4" fill="#d4b02a"/>
+      <circle cx="21" cy="17" r="7" fill="#16181d"/>
+      <text x="36" y="22" class="t k">Filling up</text>
+    </g></g>
+    <g transform="translate(216 336)"><g class="in d5">
+      <rect width="168" height="34" rx="4" fill="#e27a2c"/>
+      <path d="M21 9L29 24H13Z" fill="#16181d"/>
+      <text x="38" y="22" class="t k">Close to limit</text>
+    </g></g>
+    <g transform="translate(396 336)"><g class="in d5">
+      <rect width="162" height="34" rx="4" fill="#c9372c"/>
+      <path d="M17 9H25L30 14V22L25 27H17L12 22V14Z" fill="#fff"/>
+      <text x="38" y="22" class="t kw">Over the limit</text>
+    </g></g>
+  </g>
+</svg>
